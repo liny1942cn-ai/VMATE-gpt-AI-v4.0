@@ -1,0 +1,7 @@
+{
+  "name": " VMATE 星芒（gpt） AI 图形工作站 v4.0",
+  "description": "专业级 AI 电商图生成工具，支持真实摄影与亚马逊商用双重风格内核，精准还原材质细节。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
